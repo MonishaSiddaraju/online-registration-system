@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Techfest 2026 - Registration</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>MRIT Techfest 2026 - Registration</h1>
+    <p>Fill in every field to register.</p>
+
+    <form id="regform" action="register.php" method="post" novalidate>
+
+        <div class="row">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+            <span class="error" id="name-error"></span>
+        </div>
+
+        <div class="row">
+            <label for="usn">USN</label>
+            <input type="text" id="usn" name="usn" placeholder="4MR22CS001" required>
+            <span class="error" id="usn-error"></span>
+        </div>
+
+        <div class="row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <span class="error" id="email-error"></span>
+        </div>
+
+        <div class="row">
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="10 digits" required>
+            <span class="error" id="phone-error"></span>
+        </div>
+
+        <div class="row">
+            <label for="branch">Branch</label>
+            <select id="branch" name="branch" required>
+                <option value="">-- Choose Branch --</option>
+                <option value="CSE">Computer Science and Engineering</option>
+                <option value="ISE">Information Science and Engineering</option>
+                <option value="ECE">Electronics and Communication Engineering</option>
+                <option value="AIML">Artificial Intelligence and Machine Learning</option>
+                <option value="ME">Mechanical Engineering</option>
+                <option value="CV">Civil Engineering</option>
+            </select>
+            <span class="error" id="branch-error"></span>
+        </div>
+
+        <div class="row">
+            <span class="label">Year of Study</span>
+
+            <label class="choice"><input type="radio" name="year" value="1"> 1st Year</label>
+            <label class="choice"><input type="radio" name="year" value="2"> 2nd Year</label>
+            <label class="choice"><input type="radio" name="year" value="3"> 3rd Year</label>
+            <label class="choice"><input type="radio" name="year" value="4"> 4th Year</label>
+
+            <span class="error" id="year-error"></span>
+        </div>
+
+        <div class="row">
+            <span class="label">Select Events</span>
+
+            <label class="choice"><input type="checkbox" name="events[]" value="Coding contest"> Coding Contest</label>
+            <label class="choice"><input type="checkbox" name="events[]" value="Web design"> Web Design</label>
+            <label class="choice"><input type="checkbox" name="events[]" value="Quiz"> Quiz</label>
+            <label class="choice"><input type="checkbox" name="events[]" value="Robotics"> Robotics</label>
+
+            <span class="error" id="events-error"></span>
+        </div>
+
+        <div class="row">
+            <label class="choice">
+                <input type="checkbox" id="agree" name="agree" value="yes">
+                I will follow the Techfest rules.
+            </label>
+            <span class="error" id="agree-error"></span>
+        </div>
+
+        <button type="submit">Register</button>
+        <button type="reset" class="secondary">Clear</button>
+
+    </form>
+
+</div>
+
+<script src="jquery-3.7.1.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
